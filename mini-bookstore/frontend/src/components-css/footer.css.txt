@@ -1,0 +1,12 @@
+.footer-container {
+  background-color: #ffffff;
+  padding: 20px 40px;
+  text-align: center;
+  color: #718096;
+  border-top: 1px solid #e2e8f0;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.03);
+  font-size: 0.95rem;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

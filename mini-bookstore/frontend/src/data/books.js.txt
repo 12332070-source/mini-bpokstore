@@ -1,0 +1,28 @@
+const books = [
+  {
+    id: 1,
+    title: "The Great Gatsby",
+    author: "F. Scott Fitzgerald",
+    description: "A classic novel about wealth and society.",
+    price: "$10",
+    image: require("../images/the-great-gatsby.jpg")
+  },
+  {
+    id: 2,
+    title: "1984",
+    author: "George Orwell",
+    description: "A dystopian novel about totalitarianism.",
+    price: "$12",
+    image: require("../images/1984.png")
+  },
+  {
+    id: 3,
+    title: "To Kill a Mockingbird",
+    author: "Harper Lee",
+    description: "A novel about racial injustice in the Deep South.",
+    price: "$15",
+    image: require("../images/to-kill-a-mockingbird.png")
+  }
+];
+
+export default books;

@@ -1,0 +1,20 @@
+.books-container {
+  padding: 60px 20px;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+.books-title {
+  text-align: center;
+  font-size: 2.4rem;
+  color: #2d3748;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.books-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}

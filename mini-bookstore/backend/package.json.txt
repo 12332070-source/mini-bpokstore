@@ -1,0 +1,12 @@
+import "../pages-css/Books.css";
+
+const Admin = () => {
+  return (
+    <div className="books-container">
+      <h1 className="books-title">Admin Panel</h1>
+      <p style={{ textAlign: "center" }}>Here you can manage books (Add, Edit, Delete) - backend integration required.</p>
+    </div>
+  );
+};
+
+export default Admin;

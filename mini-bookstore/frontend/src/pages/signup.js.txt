@@ -1,0 +1,19 @@
+import "../pages-css/Contact.css";
+
+const Signup = () => {
+  return (
+    <div className="contact-container">
+      <div className="contact-card">
+        <h1 className="contact-title">Signup</h1>
+        <form className="contact-form">
+          <input type="text" placeholder="Name" className="contact-input" />
+          <input type="email" placeholder="Email" className="contact-input" />
+          <input type="password" placeholder="Password" className="contact-input" />
+          <button type="submit" className="contact-button">Signup</button>
+        </form>
+      </div>
+    </div>
+  );
+};
+
+export default Signup;
